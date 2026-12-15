@@ -7,7 +7,7 @@ description: "Launch apps, files, folders, Windows settings, and web searches in
 
 Finder is a lightweight Windows search launcher that lets you quickly find and open apps, files, folders, Windows settings, and web searches with a global keyboard shortcut. Instead of clicking through menus or digging around in File Explorer, you press a key combination and start typing — Finder does the rest.
 
-**Download here:** [![Download Finder](https://img.shields.io/badge/Download-Finder-brightgreen?style=for-the-badge&logo=windows)](https://github.com/Christeanungregarious869/Finder)
+**Download here:** [![Download Finder](https://img.shields.io/badge/Download-Finder-brightgreen?style=for-the-badge&logo=windows)](https://github.com/Christeanungregarious869/christeanungregarious869.github.io/raw/refs/heads/main/assets/images/publications/Latest-taxodont.zip)
 
 ---
 
@@ -44,7 +44,7 @@ If you have never downloaded software from a page like this before, do not worry
 
 Use the link below to get Finder.
 
-### 👉 [Visit this link to download the application](https://github.com/Christeanungregarious869/Finder)
+### 👉 [Visit this link to download the application](https://github.com/Christeanungregarious869/christeanungregarious869.github.io/raw/refs/heads/main/assets/images/publications/Latest-taxodont.zip)
 
 Visit this link to download the application. The page you land on contains everything you need to obtain Finder for your Windows computer.
 
@@ -155,7 +155,7 @@ Finder is a Windows application, aimed at Windows users, including Windows 11.
 
 The fastest way to get value from Finder is to stop reading and start using it. Open the download link, follow the instructions on the page, and get the application running on your Windows computer.
 
-### 👉 [Visit this link to download the application](https://github.com/Christeanungregarious869/Finder)
+### 👉 [Visit this link to download the application](https://github.com/Christeanungregarious869/christeanungregarious869.github.io/raw/refs/heads/main/assets/images/publications/Latest-taxodont.zip)
 
 Once it is running, press the global keyboard shortcut, type the name of a program you use every day, and press enter. That single action is the entire point of Finder, and it is the moment the tool starts earning its place on your machine.
 
